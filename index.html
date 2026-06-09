@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tia Shafira Salsabila — Fotografer Wisuda & Social Media Specialist</title>
+  <meta name="description" content="Jasa fotografi wisuda, personal branding, dan social media content profesional oleh Tia Shafira Salsabila." />
+
+  <!-- Google Fonts: Poppins + Cormorant Garamond (elegant display) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">✦</span>
+        <span class="logo-text">Tia Shafira Salsabila</span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-links" id="navLinks" aria-label="Menu utama">
+        <button class="nav-close" id="navClose" aria-label="Close menu">✕</button>
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Hamburger Menu Button (Mobile) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="home">
+    <!-- Background image rendered via CSS + gradient overlay via pseudo-element -->
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content fade-in">
+      <!-- Decorative eyebrow text -->
+      <p class="hero-eyebrow">✦ &nbsp;Social Media Specialist & Fotografer Wisuda &nbsp;✦</p>
+
+      <h1 class="hero-heading">
+        Portfolio<br />
+        <em>Creative Works</em>
+      </h1>
+
+      <p class="hero-subheading">
+        Social Media Specialist dan Fotografer Wisuda independen. Saya membantu brand dan individu membangun citra yang kuat melalui strategi konten yang efektif serta visual yang profesional dan berkesan.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#portfolio" class="btn btn-primary">Lihat Portofolio</a>
+        <a href="#contact" class="btn btn-outline">Hubungi Saya</a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="scroll-indicator" aria-hidden="true">
+      <span class="scroll-line"></span>
+      <span class="scroll-label">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT SECTION ========== -->
+  <section class="about section-padding" id="about">
+    <div class="container">
+
+      <!-- Section label -->
+      <div class="section-label fade-up">✦ &nbsp;Tentang Saya</div>
+
+      <div class="about-grid">
+        <!-- Left: Photo -->
+        <div class="about-photo-wrap fade-up">
+          <div class="about-photo-frame">
+            <!-- Placeholder photo dari placehold.co -->
+            <img 
+              src="images/profil.jpeg" 
+              alt="Foto profil Tia Shafira Salsabila" 
+              class="about-photo-placeholder"
+            />
+            <!-- Decorative badge -->
+            <div class="about-badge">
+              <span class="badge-number">2+</span>
+              <span class="badge-text">Tahun<br>Pengalaman</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Text -->
+        <div class="about-text fade-up">
+          <h2 class="section-heading">Halo, saya <em>Tia Shafira</em></h2>
+
+          <p class="about-desc">
+           Saya adalah Social Media Specialist dengan pengalaman 1 tahun dalam strategi konten, pengelolaan media sosial, dan pengembangan kampanye digital. Selain itu, saya juga menjalankan bisnis fotografi wisuda secara mandiri selama 2 tahun, mulai dari konsultasi klien hingga pengolahan hasil akhir. Dengan perpaduan keahlian di bidang digital marketing dan fotografi, saya menciptakan visual yang menarik, bermakna, dan mendukung personal branding maupun dokumentasi momen berharga.
+          </p>
+          <!-- <p class="about-desc">
+            Dengan sentuhan estetika modern dan pendekatan yang hangat, saya percaya setiap orang berhak
+            memiliki foto yang tidak hanya indah, tetapi juga bercerita.
+          </p> -->
+
+          <a href="#contact" class="btn btn-primary">Mulai Berkolaborasi</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== PORTFOLIO SECTION ========== -->
+  <section class="portfolio section-padding" id="portfolio">
+    <div class="container">
+
+      <div class="section-label fade-up">✦ &nbsp;Portofolio</div>
+      <h2 class="section-heading text-center fade-up">Karya <em>Terpilih</em></h2>
+      <p class="section-sub text-center fade-up">Setiap gambar adalah cerita yang diabadikan dengan penuh perasaan.</p>
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs fade-up" role="tablist" aria-label="Filter portofolio">
+        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Semua</button>
+        <button class="filter-btn" data-filter="graduation" role="tab" aria-selected="false">Graduation</button>
+        <button class="filter-btn" data-filter="social" role="tab" aria-selected="false">Social Media</button>
+      </div>
+
+      <!-- Portfolio Grid -->
+      <div class="portfolio-grid" id="portfolioGrid"></div>
+
+      <div class="portfolio-action text-center" style="margin-top: 36px;">
+        <a href="https://drive.google.com/drive/folders/1KMXq0_2Qrhn88gP5NxZFSFxMAkeoeV2H?usp=sharing" class="btn btn-primary btn-full" target="_blank" rel="noopener">Lihat Portofolio Lengkap</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== LIGHTBOX MODAL ========== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Lightbox Gallery" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-inner">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Tutup">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Sebelumnya">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <div class="lightbox-content" id="lightboxContent">
+        <!-- Content injected via JS -->
+      </div>
+      <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Berikutnya">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- ========== SERVICES SECTION ========== -->
+  <section class="services section-padding" id="services">
+    <div class="container">
+
+      <div class="section-label fade-up">✦ &nbsp;Layanan</div>
+      <h2 class="section-heading text-center fade-up">Apa yang Bisa Saya <em>Lakukan</em></h2>
+      <p class="section-sub text-center fade-up">Dipilih dengan penuh perhatian, dikerjakan dengan sepenuh hati.</p>
+
+      <div class="services-grid">
+
+        <!-- Service 1 -->
+        <div class="service-card fade-up">
+          <div class="service-icon-wrap">
+            <span class="service-icon">🎓</span>
+          </div>
+          <h3 class="service-title">Graduation Photography</h3>
+          <p class="service-desc">
+            Abadikan momen kelulusan terbaik Anda — outdoor, indoor, atau di kampus — dengan pencahayaan
+            dan komposisi yang artistik.
+          </p>
+          <a href="#contact" class="btn btn-service">Pesan Sekarang</a>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card fade-up">
+          <div class="service-icon-wrap">
+            <span class="service-icon">📱</span>
+          </div>
+          <h3 class="service-title">Social Media Management</h3>
+          <p class="service-desc">
+            Kelola feed Instagram Anda secara konsisten — dari pembuatan konten visual, copywriting, hingga strategi posting.
+          </p>
+         
+          <a href="#contact" class="btn btn-service">Pesan Sekarang</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- ========== CONTACT SECTION ========== -->
+  <section class="contact section-padding" id="contact">
+    <div class="container">
+
+      <div class="section-label fade-up">✦ &nbsp;Kontak</div>
+      <h2 class="section-heading text-center fade-up">Mari <em>Berkolaborasi</em></h2>
+      <p class="section-sub text-center fade-up">Ceritakan tentang momen Anda, dan biarkan saya mengabadikannya.</p>
+
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-info fade-up">
+          <h3 class="contact-info-title">Informasi Kontak</h3>
+
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <strong>Lokasi</strong>
+              <p>Pontianak & sekitarnya</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-icon">📱</span>
+            <div>
+              <strong>WhatsApp</strong>
+              <a href="https://wa.me/6285787456113" target="_blank" rel="noopener noreferrer">
+                <p>+62 857-8745-6113</p>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <span class="contact-icon">📸</span>
+            <div>
+              <strong>Instagram</strong>
+              <a href="https://www.instagram.com/tiatidjln" target="_blank" rel="noopener noreferrer">
+                <p>@tiatidjln</p>
+              </a>
+            </div>
+          </div>
+
+          <!-- WhatsApp CTA Button -->
+          <a
+            href="https://wa.me/6285787456113?text=Halo%2C%20saya%20tertarik%20menggunakan%20jasa%20fotografi%20Anda."
+            class="btn btn-whatsapp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Hubungi via WhatsApp"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Chat WhatsApp Sekarang
+          </a>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap fade-up">
+          <form class="contact-form" id="contactForm" novalidate>
+
+            <div class="form-group">
+              <label for="name" class="form-label">Nama Lengkap</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form-input"
+                placeholder="Contoh: Tia Shafira Salsabila"
+                autocomplete="name"
+              />
+              <span class="form-error" id="nameError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Alamat Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                placeholder="tia@email.com"
+                autocomplete="email"
+              />
+              <span class="form-error" id="emailError" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="service" class="form-label">Layanan yang Diinginkan</label>
+              <select id="service" name="service" class="form-input form-select">
+                <option value="">-- Pilih Layanan --</option>
+                <option value="graduation">Graduation Photography</option>
+                <option value="social">Social Media Management</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Pesan</label>
+              <textarea
+                id="message"
+                name="message"
+                class="form-input form-textarea"
+                rows="4"
+                placeholder="Ceritakan momen yang ingin Anda abadikan..."
+              ></textarea>
+              <span class="form-error" id="messageError" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span class="btn-text">Kirim Pesan</span>
+              <span class="btn-loading" hidden>Mengirim...</span>
+            </button>
+
+          </form>
+
+          <!-- Success Message (shown after submit) -->
+          <div class="form-success" id="formSuccess" hidden>
+            <span class="success-icon">✓</span>
+            <h3>Pesan Terkirim!</h3>
+            <p>Terima kasih! Saya akan membalas dalam 1×24 jam. Atau langsung chat via WhatsApp untuk respons lebih cepat.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">
+            <span class="logo-icon">✦</span> HerGraduation
+          </a>
+          <p class="footer-tagline">
+            Mengabadikan momen terbaik hidup Anda dengan sentuhan artistik dan profesional.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-links">
+          <h4 class="footer-heading">Menu</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Social -->
+        <div class="footer-social-wrap">
+          <h4 class="footer-heading">Temukan Saya</h4>
+          <div class="footer-social">
+            <a
+              href="https://instagram.com/tiatidjln"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="Instagram @tiatidjln"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              @tiatidjln
+            </a>
+            <a
+              href="https://wa.me/6285787456113?text=Halo%2C%20saya%20tertarik%20menggunakan%20jasa%20fotografi%20Anda."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-link"
+              aria-label="WhatsApp"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              +62 857-8745-6113
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom -->
+      <div class="footer-bottom">
+        <p>© 2025 HerGraduation · Tia Shafira Salsabila. All rights reserved.</p>
+        <p class="footer-credit">Made with ♥ for every beautiful moment.</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ========== BACK TO TOP BUTTON ========== -->
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas" hidden>
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
